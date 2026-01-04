@@ -7,7 +7,7 @@ This project helps understand basic DOM manipulation, event handling, and game l
 
 ## 🔗 Live Demo
 
-👉 **Project Hosted Link:**  
+https://gokullss.github.io/Rock-Paper-Scissor/
 
 
 Features
